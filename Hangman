@@ -1,0 +1,16 @@
+import random
+
+words = ["four","hello","what","name"]
+
+
+randomWord = random.choice(words)
+
+guess = input("Enter your guess:")
+
+
+while guess != randomWord:
+    print("Wrong guess. Try again.")
+    guess = input("Enter your guess:")
+
+
+print("Correct!")
